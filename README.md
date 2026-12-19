@@ -10,14 +10,15 @@ the online e-commerce and order management system is a web based application whe
 5. Suppliers
 6. Product Owners
 ## User Stories
-|Us-1|As a customer, I want to search and filter products, so that I can easily find the products I need|
-|US-2|As a customer, I want to add and remove items from my shopping cart, so that I can manage my order before checkout|
-|US-3|As a customer, I want to make secure online payment, so that I can complete my purchase safely|
-|US-4|As a customer, I want to track my order, so that I know the current delivery status|
-|US-5|As a store admin, I want to add ,edit ,delete product listings, so that I can manage the product catalog|
-|US-6|As a store admin, I want to receive lock stock alert, so that I can restock products on time| 
-|US-7|As a customer, I want to give product rating and reviews, so that I can share my shopping experience with others|
-|US-8|As a customer, I want to request returns and refunds within 7 days of delivery, so that I can get a refund for defective product|
+|ID| User story|
+| US-1 | As a customer, I want to search and filter products, so that I can easily find the products I need |
+| US-2 | As a customer, I want to add and remove items from my shopping cart, so that I can manage my order before checkout |
+| US-3 | As a customer, I want to make secure online payment, so that I can complete my purchase safely |
+| US-4 | As a customer, I want to track my order, so that I know the current delivery status |
+| US-5 | As a store admin, I want to add ,edit ,delete product listings, so that I can manage the product catalog |
+| US-6 | As a store admin, I want to receive lock stock alert, so that I can restock products on time | 
+| US-7 | As a customer, I want to give product rating and reviews, so that I can share my shopping experience with others |
+| US-8 | As a customer, I want to request returns and refunds within 7 days of delivery, so that I can get a refund for defective product |
 ## Acceptance Criteria (Given-When-Then)
 ### US-1: Search and Filter products
 **Given:**A customer is on the home page
