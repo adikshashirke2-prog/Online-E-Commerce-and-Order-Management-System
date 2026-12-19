@@ -22,47 +22,47 @@ the online e-commerce and order management system is a web based application whe
 | US-8 | As a customer, I want to request returns and refunds within 7 days of delivery, so that I can get a refund for defective product |
 ## Acceptance Criteria (Given-When-Then)
 ### US-1: Search and Filter products
-**Given:**A customer is on the home page
-**When:**The customer enters a product name in the search box
-**Then:**The system display matching product
+**Given:**A customer is on the home page.
+**When:**The customer enters a product name in the search box.
+**Then:**The system display matching product.
 
 ### US-2: Shopping cart management
-**Given:**A customer is viewing an available product
-**When:**The customer clicks the add to cart button 
-**Then:**The product is added to the shopping cart and the cart count is updated
+**Given:**A customer is viewing an available product.
+**When:**The customer clicks the add to cart button. 
+**Then:**The product is added to the shopping cart and the cart count is updated.
 
 ### US-3: Secure online payment
-**Given:**A customer has added product to cart
-**When:**The customer selects a payment method and completes the payment
-**Then:**The system confirms the order and generate the order id
+**Given:**A customer has added product to cart.
+**When:**The customer selects a payment method and completes the payment.
+**Then:**The system confirms the order and generate the order id.
 
 ### US-4: Order tracking
-**Given:**A customer has successfully placed an order
-**When:**The customer opens my order page
-**Then:**The system displays the current order status and expected delivery date
+**Given:**A customer has successfully placed an order.
+**When:**The customer opens my order page.
+**Then:**The system displays the current order status and expected delivery date.
 
 ### US-5: Mange product listings
-**Given:**Store admin is logged in into the admin dashboard
-**When:**The admin add a new product with valid details
-**Then:**The product is saved and displayed in the product catalog
+**Given:**Store admin is logged in into the admin dashboard.
+**When:**The admin add a new product with valid details.
+**Then:**The product is saved and displayed in the product catalog.
 
 ### US-6: Low stock alerts
-**Given:**A product has minimum stock limit of 5 units
-**When:**The product stock becomes less than 5 units
-**Then:**The system sends a low stock notification to the store admin
+**Given:**A product has minimum stock limit of 5 units.
+**When:**The product stock becomes less than 5 units.
+**Then:**The system sends a low stock notification to the store admin.
 
 ### US-7: Product rating and reviews
-**Given:**A customer has purchased and received  a product
-**When:**The customer submit rating and review
-**Then:**The system saves and display the review
+**Given:**A customer has purchased and received  a product.
+**When:**The customer submit rating and review.
+**Then:**The system saves and display the review.
 
 ### US-8: Return and refund
-**Given:**A customer has received a product within a last 7 days
-**When:**The customer submit a valid return request 
+**Given:**A customer has received a product within a last 7 days.
+**When:**The customer submit a valid return request. 
 **Then:**The system register the return request and display its status
 
 ## Definition of ready
--Description is clear
+-Description is clear.
 -Acceptance criteria are defined
 -Story is estimated
 -Dependencies are identified
